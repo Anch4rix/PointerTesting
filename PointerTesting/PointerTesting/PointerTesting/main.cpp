@@ -17,6 +17,8 @@ int main()
 	m_PlayerLives -= 1;
 	ShowHealth(m_PlayerLives);
 
+	std::cout << "Output lives: " << m_LivesPointer <<  " Output " << *m_LivesPointer << std::endl;
+
 	std::cout << "Output name: " << m_PlayerName << std::endl;
 }
 
