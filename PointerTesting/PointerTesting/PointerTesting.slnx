@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="PointerTesting/PointerTesting.vcxproj" />
+  <Project Path="PointerTesting/PointerTesting.vcxproj" Id="5ee1ebe2-8fce-4b49-a2c9-3051713ee3d9" />
 </Solution>
