@@ -6,13 +6,16 @@ int main()
 {
 	//Making name a memory address then referring back to it using the pointer name;
 
-	void Player::AssignName(m_NamePointer);
-	void Health::ShowHealth(m_PlayerLives);
+	//Health* health;
+	//Player* player;
 
-	m_PlayerLives -= 1;
-	ShowHealth(m_PlayerLives);
+	//std::string name = player->GetName();
+	//player->AssignName(name);
 
-	std::cout << "Output lives: " << m_LivesPointer <<  " Output " << *m_LivesPointer << std::endl;
 
-	std::cout << "Output name: " << m_PlayerName << std::endl;
+	
+
+	//std::cout << "Output lives: " << m_LivesPointer <<  " Output " << *m_LivesPointer << std::endl;
+
+	//std::cout << "Output name: " << m_PlayerName << std::endl;
 }
